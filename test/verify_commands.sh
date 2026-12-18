@@ -56,6 +56,7 @@ ok "cli help" cli help
 ok "cli version" cli version
 ok "cli plugins" cli plugins
 contains "cli help shows update" "update" cli help
+contains "cli help shows local" "local" cli help
 
 # Plugins
 ok "git" git
