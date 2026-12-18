@@ -12,7 +12,8 @@ Commands:
   help            Show this help
   version         Show version
   plugins         List plugins
-  install-local   Copy local dev to install dir
+  local           Use this checkout as the cbash you run
+  install-local   Copy a local tree into the install dir
   update          Update CBASH
   reload          Reload shell
 EOF
@@ -26,6 +27,12 @@ cli_version() {
         [[ -n "$git_info" ]] && v="$v ($git_info)"
     fi
     echo "cbash $v"
+}
+
+cli_local() {
+    local script="$CBASH_DIR/tools/setup-local.sh"
+    [[ -f "$script" ]] || { echo "Error: Missing $script" >&2; return 1; }
+    sh "$script"
 }
 
 cli_install_local() {
@@ -43,6 +50,7 @@ _main() {
         help)          cli_help ;;
         version)       cli_version ;;
         plugins)       cbash_list_plugins ;;
+        local)         cli_local ;;
         install-local) shift; cli_install_local "$@" ;;
         update)        cli_update ;;
         reload)        cli_reload ;;

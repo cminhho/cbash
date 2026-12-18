@@ -190,6 +190,7 @@ CLI form: `cbash <plugin> <subcommand>`. Use `cbash --full` for the full list an
 | Proxy | `cbash proxy show` | Show proxy settings |
 | Build | `cbash mvn` | Maven wrapper + aliases (mci, build, …) |
 | Build | `cbash npm` | npm/npx aliases (ni, nr, nx, …) |
+| CLI | `cbash cli local` | Run cbash from this local checkout |
 | CLI | `cbash cli update` | Upgrade CBASH CLI |
 
 ---
