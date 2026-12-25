@@ -5,9 +5,7 @@
 alias log='cbash dev log'
 alias logs='cbash dev logs'
 alias stop='cbash dev stop'
-alias exec='cbash dev exec'
 alias status='cbash dev status'
-alias kill='cbash dev kill'
 alias kill-all='cbash dev kill-all'
 
 # Function aliases
